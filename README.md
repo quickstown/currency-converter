@@ -4,9 +4,7 @@
 
 ## 📸 Скриншот работы
 
-git add README.md screenshots/console.png
-git commit -m "Add README and console screenshot"
-git push
+console.png
 
 ## ✨ Возможности
 
